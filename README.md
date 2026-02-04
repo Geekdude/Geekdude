@@ -6,6 +6,7 @@ I'm a Software Engineer in the [Architectures and Performance Group](https://www
 
 - 🎓 **PhD in Computer Engineering** from the University of Tennessee, Knoxville
 - 💼 Currently working on neuromorphic systems, AI for HPC, and heterogeneous computing
+- 📍 Based in Knoxville, Tennessee
 
 ## 🌐 Connect With Me
 
@@ -82,3 +83,4 @@ My PhD work on communications infrastructure for large-scale neuromorphic system
 - 🧠 Passionate about building a second brain and personal knowledge management systems
 - 🎓 Studied abroad in London (Engineering program, 2013)
 - 🚗 Helped create software for the world's first 3D printed drivable car at ORNL
+
